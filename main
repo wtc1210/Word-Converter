@@ -1,0 +1,17 @@
+#get word from user
+word=input('Enter a word:')
+#define variables
+asc= [ord(char) for char in word]
+binary=[format(ord(char), '08b') for char in word]
+hexadecimal=[format(ord(char), '02x') for char in word]
+octal=[format(ord(char), '03o') for char in word]
+#combining to single strings
+binaryString= ' '.join(binary)
+hexString= ' '.join(hexadecimal)
+octalString= ' '.join(octal)
+#print
+print(f'Your word is: {word}')
+print(f'{word} in ASCii is {asc}')
+print(f'{word} in Binary is {binaryString}')
+print(f'{word} in Hexadecimal is {hexString}')
+print(f'{word} in Octal is {octalString}')
